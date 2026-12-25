@@ -107,7 +107,7 @@ The prediction system uses these 10 features:
 
 ## ⚠️ Medical Disclaimer
 
-LiverCare AI is an educational machine-learning project, not a clinically validated medical device.
+The System is an educational machine-learning project, not a clinically validated medical device.
 
 Its predictions must not be interpreted as a medical diagnosis or used for screening, treatment, or healthcare decisions. The dataset is relatively small and geographically limited. Always consult a qualified healthcare professional for medical interpretation.
 
