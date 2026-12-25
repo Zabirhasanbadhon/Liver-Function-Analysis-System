@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🩺 Liver Function Analysis System
 
 **Liver Function Analysis System** is a Python-based desktop application that uses Machine Learning to estimate the likelihood of liver disease based on patient demographic information and liver function test measurements.
@@ -6,6 +8,7 @@ Built with **Python, Tkinter, Scikit-learn, Pandas, NumPy, and Pillow**, the app
 
 The system compares three machine learning algorithms — Random Forest, Logistic Regression, and Support Vector Machine (SVM) — and uses the selected trained model to generate predictions.
 
+</div>
 ---
 
 ## ✨ Features
