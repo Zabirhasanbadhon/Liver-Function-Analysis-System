@@ -1,0 +1,30 @@
+{
+    "selected_model": "Random Forest",
+    "target_column": "Selector",
+    "positive_class": 1,
+    "class_meaning": {
+        "0": "Non-liver class",
+        "1": "Liver class"
+    },
+    "feature_order": [
+        "Age",
+        "Gender",
+        "TB",
+        "DB",
+        "Alkphos",
+        "Sgpt",
+        "Sgot",
+        "TP",
+        "ALB",
+        "A/G Ratio"
+    ],
+    "test_metrics": {
+        "Model": "Random Forest",
+        "Accuracy": 0.7350427350427351,
+        "Precision": 0.7888888888888889,
+        "Recall": 0.8554216867469879,
+        "F1 Score": 0.8208092485549133,
+        "ROC AUC": 0.7795889440113395
+    },
+    "warning": "Educational estimate only; not clinically validated or a diagnosis."
+}
